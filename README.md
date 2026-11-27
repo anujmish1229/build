@@ -4,6 +4,21 @@ Poltar is an iOS app that scans a real room and furnishes it with real products 
 
 Created by [Anirud](https://github.com/AnirudIye), [Anuj](https://github.com/anujmish1229), [Suad](https://github.com/suad52) and [Tamir](https://github.com/tamirsaif).
 
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/welcome.png" width="200" alt="Welcome screen"><br>Welcome</td>
+    <td align="center"><img src="docs/screenshots/board.png" width="200" alt="The Board of ready-made designs"><br>The Board</td>
+    <td align="center"><img src="docs/screenshots/design.png" width="200" alt="A saved design in 3D"><br>A design in 3D</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/layouts.png" width="200" alt="Choosing a layout for a calm japandi bedroom"><br>Choosing a layout</td>
+    <td align="center"><img src="docs/screenshots/edit.png" width="200" alt="Removing the plant with a typed request"><br>"remove the plant"</td>
+    <td align="center"><img src="docs/screenshots/floor-plan.png" width="200" alt="Floor plan review with wall lengths"><br>Floor plan review</td>
+  </tr>
+</table>
+
+<sub>Screenshots from the iOS Simulator using the built-in sample rooms.</sub>
+
 ## What it does
 
 - **Scan a room:** use a LiDAR iPhone or iPad to get a clean floor plan of the empty room, then correct it with tape-measured wall lengths and editable doors and windows. Sample rooms let you try the app without LiDAR.
